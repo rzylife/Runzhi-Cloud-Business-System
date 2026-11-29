@@ -4,9 +4,6 @@
 
 为了保证用户体验，润知云特此开发该系统。
 
-<img width="916" height="569" alt="a81f0df6453dc8c345292feae695acec" src="https://github.com/user-attachments/assets/679d937e-2f49-4226-aa85-ee4efc43de71" />
-
-
 请勿从上方下载源码，上方为1.0版本，不推荐下载。请点击releases标签下载
 <h2>使用说明：</h2>
 <p>本业务系统从2.0版本开始需要Nignx 1.21.1
@@ -86,7 +83,7 @@
   QQ 群：1002741441
 官方防伪与授权查询平台：[https://zh.rzy.life/sq]
 
-                                                                                                                     —— 润知云源码部门  
+            —— 润知云源码部门  
                                                                                                                             [https://rzy.life]
                                                                                                                               2026 年 3 月 
                                                                                                                               
